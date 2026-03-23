@@ -3,7 +3,13 @@
 import { fadeInUp } from "@/lib/framer-variants";
 import { motion } from "framer-motion";
 import { Map } from "lucide-react";
+import { Cormorant_Garamond } from "next/font/google";
 
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["300", "400", "600"],
+  style: ["normal", "italic"],
+});
 // components/LaCascadeLocation.tsx
 export default function LaCascadeLocation() {
   return (
@@ -16,16 +22,32 @@ export default function LaCascadeLocation() {
           variants={fadeInUp}
           className="text-center"
         >
-          <div className="inline-flex items-center gap-3 rounded-full border border-[var(--gold)]/30 bg-black/40 px-6 py-2 text-[var(--gold)]">
+          <div className="inline-flex items-center gap-3 rounded-full border border-[var(--gold)]/30 bg-black/40 px-6 py-2 text-[var(--gold)] mb-8">
             <Map size={20} />
             <span className="text-sm font-medium uppercase tracking-wider">
               LaCascade Location
             </span>
           </div>
-          <h2 className="mt-8 text-5xl font-medium text-white md:text-6xl">
+          {/*<h2 className="mt-8 text-5xl font-medium text-white md:text-6xl">
             Find Us Here
           </h2>
           <p className="mt-6 text-xl text-gray-400 max-w-3xl mx-auto">
+            Tap golden hotspots to discover hidden gem around Tangalle.
+          </p>*/}
+
+          <h2
+            className={`text-5xl md:text-7xl font-light text-white tracking-tight ${cormorant.className}`}
+          >
+            Find Us{" "}
+            <span
+              className={`italic text-[var(--gold)] ${cormorant.className}`}
+            >
+              Here
+            </span>
+          </h2>
+          <p
+            className={`mt-4 text-lg text-white/40 font-light ${cormorant.className}`}
+          >
             Tap golden hotspots to discover hidden gem around Tangalle.
           </p>
         </motion.div>

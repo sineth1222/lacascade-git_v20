@@ -5,7 +5,13 @@ import { motion } from "framer-motion";
 import { fadeInUp, staggerContainer } from "@/lib/framer-variants";
 import { Contact, Send } from "lucide-react";
 import { useState } from "react";
+import { Cormorant_Garamond } from "next/font/google";
 
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["300", "400", "600"],
+  style: ["normal", "italic"],
+});
 export default function ContactForm() {
   const [status, setStatus] = useState<
     "idle" | "loading" | "success" | "error"
@@ -29,16 +35,33 @@ export default function ContactForm() {
           variants={fadeInUp}
           className="text-center"
         >
-          <div className="inline-flex items-center gap-3 rounded-full border border-[var(--gold)]/30 bg-black/40 px-6 py-2 text-[var(--gold)]">
+          <div className="inline-flex items-center gap-3 rounded-full border border-[var(--gold)]/30 bg-black/40 px-6 py-2 text-[var(--gold)] mb-8">
             <Contact size={20} />
             <span className="text-sm font-medium uppercase tracking-wider">
               LaCascade Contact
             </span>
           </div>
-          <h2 className="mt-8 text-5xl font-medium text-white md:text-6xl">
+          {/*<h2 className="mt-8 text-5xl font-medium text-white md:text-6xl">
             Get in Touch
           </h2>
           <p className="mt-6 text-xl text-gray-400 max-w-2xl mx-auto">
+            We'd love to hear from you — whether you're planning your escape or
+            have questions.
+          </p>*/}
+
+          <h2
+            className={`text-5xl md:text-7xl font-light text-white tracking-tight ${cormorant.className}`}
+          >
+            Get in{" "}
+            <span
+              className={`italic text-[var(--gold)] ${cormorant.className}`}
+            >
+              Touch
+            </span>
+          </h2>
+          <p
+            className={`mt-4 text-lg text-white/40 font-light ${cormorant.className}`}
+          >
             We'd love to hear from you — whether you're planning your escape or
             have questions.
           </p>

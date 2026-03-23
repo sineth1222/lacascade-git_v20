@@ -229,7 +229,7 @@ function MenuContent() {
                   ${
                     activeCategory === cat.id
                       ? "bg-[var(--gold)] text-black shadow-lg shadow-gold/30"
-                      : "bg-black/60 text-gold border border-gold/30 hover:bg-gold/10 hover:border-gold"
+                      : "bg-black/60 gold-text border gold-border hover:bg-gold/10 hover:border-gold"
                   }`}
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
@@ -244,13 +244,13 @@ function MenuContent() {
         {/* Search Bar */}
         <div className="max-w-2xl mx-auto mb-12">
           <div className="relative">
-            <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-gold h-5 w-5" />
+            <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-200 h-5 w-5" />
             <input
               type="text"
               placeholder="Search dishes, descriptions or prices..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-12 pr-12 py-4 bg-black/60 border border-gold/30 rounded-2xl text-white placeholder-gray-500 focus:border-gold focus:outline-none transition-all"
+              className="w-full pl-12 pr-12 py-4 bg-black/60 border gold-border rounded-2xl text-white placeholder-gray-200 focus:border-gold focus:outline-none transition-all"
             />
             {searchQuery && (
               <button
@@ -286,7 +286,7 @@ function MenuContent() {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -10 }}
                   transition={{ duration: 0.4 }}
-                  className="bg-black/60 border border-gold/20 rounded-2xl overflow-hidden shadow-lg hover:shadow-gold/20 transition-shadow"
+                  className="bg-black/60 border gold-border rounded-2xl overflow-hidden shadow-lg hover:shadow-gold/20 transition-shadow"
                 >
                   <button
                     onClick={() => toggleExpand(item.id)}
@@ -297,7 +297,7 @@ function MenuContent() {
                         <h3 className="text-xl font-medium text-white group-hover:text-gold transition-colors">
                           {item.name}
                           {item.isSpecial && (
-                            <span className="ml-2 text-xs bg-gold/20 text-gold px-2 py-1 rounded-full">
+                            <span className="ml-3 text-xs gold-bg text-gray-900 px-2.5 py-1 rounded-full">
                               Special
                             </span>
                           )}
@@ -313,7 +313,7 @@ function MenuContent() {
                           {item.price}
                         </span>
                         <ChevronDown
-                          className={`h-5 w-5 text-gold mt-2 transition-transform ${
+                          className={`h-5 w-5 gold-text mt-2 transition-transform ${
                             expandedItems.has(item.id) ? "rotate-180" : ""
                           }`}
                         />

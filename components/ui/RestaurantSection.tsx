@@ -5,6 +5,13 @@ import { ChefHat, ArrowRight } from "lucide-react";
 import { RestaurantCard } from "./RestaurantCard";
 import { staggerContainer, fadeInUp } from "@/lib/framer-variants";
 import Link from "next/link";
+import { Cormorant_Garamond } from "next/font/google";
+
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["300", "400", "600"],
+  style: ["normal", "italic"],
+});
 
 const featuredDishes = [
   {
@@ -53,18 +60,35 @@ export function RestaurantSection() {
           variants={fadeInUp}
           className="text-center"
         >
-          <div className="inline-flex items-center gap-3 rounded-full border border-[var(--gold)]/30 bg-black/40 px-6 py-2 text-[var(--gold)]">
+          <div className="inline-flex items-center gap-3 rounded-full border border-[var(--gold)]/30 bg-black/40 px-6 py-2 text-[var(--gold)] mb-8">
             <ChefHat size={20} />
             <span className="text-sm font-medium uppercase tracking-wider">
               LaCascade Dining
             </span>
           </div>
 
-          <h2 className="mt-8 text-5xl font-medium text-white md:text-6xl lg:text-7xl">
+          {/*<h2 className="mt-8 text-5xl font-medium text-white md:text-6xl lg:text-7xl">
             Culinary Serenity
           </h2>
 
           <p className="mt-6 text-xl text-gray-400 max-w-3xl mx-auto leading-relaxed">
+            Locally-sourced ingredients meet refined coastal cuisine — where
+            every dish tells a story of Tangalle’s land and sea.
+          </p>*/}
+
+          <h2
+            className={`text-5xl md:text-7xl font-light text-white tracking-tight ${cormorant.className}`}
+          >
+            Culinary{" "}
+            <span
+              className={`italic text-[var(--gold)] ${cormorant.className}`}
+            >
+              Serenity
+            </span>
+          </h2>
+          <p
+            className={`mt-4 text-lg text-white/40 font-light ${cormorant.className}`}
+          >
             Locally-sourced ingredients meet refined coastal cuisine — where
             every dish tells a story of Tangalle’s land and sea.
           </p>
