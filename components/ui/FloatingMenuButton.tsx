@@ -41,7 +41,7 @@ export default function FloatingMenuButton() {
   };
 
   return (
-    <div className="fixed bottom-10 right-10 z-[9999]">
+    <div className="fixed bottom-30 right-8 z-100">
       {/* Main button */}
       <motion.button
         onClick={() => setIsOpen(!isOpen)}
