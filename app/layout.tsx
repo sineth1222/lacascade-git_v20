@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/ui/Navbar";
-import FloatingMenuButton from "@/components/ui/FloatingMenuButton";
+//import FloatingMenuButton from "@/components/ui/FloatingMenuButton";
 
 // Load Inter with variable font support
 const inter = Inter({
@@ -27,7 +27,6 @@ export default function RootLayout({
       <body className="font-sans">
         <Navbar />
         {children}
-        <FloatingMenuButton />
       </body>
     </html>
   );

@@ -13,6 +13,7 @@ import { useState } from "react";
 import { ScrollProgress } from "@/components/ui/Scrollprogress";
 import { FloatingActions } from "@/components/ui/Floatingactions";
 import { LoadingScreen } from "@/components/ui/Loadingscreen ";
+import FloatingMenuButton from "@/components/ui/FloatingMenuButton";
 //import { WhatsAppButton } from "@/components/ui/Whatsappbutton";
 //import { WeatherWidget } from "@/components/ui/WeatherWidget";
 
@@ -35,6 +36,7 @@ export default function Home() {
           {/*<WhatsAppButton />
           <WeatherWidget />*/}
           <FloatingActions />
+          <FloatingMenuButton />
         </div>
 
         {/* Footer spacer */}
