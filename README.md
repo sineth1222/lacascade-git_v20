@@ -1,4 +1,5 @@
-<img width="1366" height="720" alt="image" src="https://github.com/user-attachments/assets/3e6b06f9-7f1a-47b7-9a62-ed171cf6262f" />
+![Screenshot_7-4-2026_13319_lacascade vercel app](https://github.com/user-attachments/assets/fb26c376-26d1-4066-adc6-b0ab6e5da318)
+
 
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
